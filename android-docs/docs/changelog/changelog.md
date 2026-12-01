@@ -1,6 +1,17 @@
 # Changelog: `android-bluegps-sdk`
 
 ## android-bluegps-sdk
+### Version 6.4.2
+**01/12/2026**
+
+#### 🐛 Apps built with the SDK support devices with 16 KB memory pages
+- `androidx.datastore` goes from 1.2.0 to 1.2.1. The native library of 1.2.0,
+  `libdatastore_shared_counter.so`, has a RELRO segment that is not 16 KB aligned: APK Analyzer
+  reported every app built with the SDK as "Does not support 16 KB devices", and devices with
+  16 KB pages showed a compatibility warning at launch. Google Play requires 16 KB support for
+  apps that target Android 15 or later.
+- No change to the API or to the behaviour.
+
 ### Version 6.4.1
 **18/11/2026**
 
