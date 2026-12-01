@@ -3,7 +3,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.synapseslab</groupId>
   <artifactId>android-bluegps-sdk</artifactId>
-  <version>6.4.1</version>
+  <version>6.4.2</version>
   <packaging>aar</packaging>
   <build>
     <plugins>
@@ -63,7 +63,7 @@
     <dependency>
       <groupId>androidx.datastore</groupId>
       <artifactId>datastore-preferences</artifactId>
-      <version>1.2.0</version>
+      <version>1.2.1</version>
       <scope>runtime</scope>
     </dependency>
     <dependency>

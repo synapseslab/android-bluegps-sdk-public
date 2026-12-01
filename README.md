@@ -9,7 +9,7 @@
 
 | Latest Update    | Stable Release	 | Beta Release    | Alpha Release   |
 | ---------------- | --------------- | --------------- | --------------- |
-| November 18, 2026  | 6.4.1        | -               | -               |
+| December 1, 2026  | 6.4.2        | -               | -               |
 
 ## Integration guide
 ### Requirements
@@ -59,7 +59,7 @@ The `version` corresponds to release version, for example:
 
 ```gradle
 dependencies {
-    implementation 'com.github.synapseslab:android-bluegps-sdk-public:6.4.1'
+    implementation 'com.github.synapseslab:android-bluegps-sdk-public:6.4.2'
 }
 ```
 

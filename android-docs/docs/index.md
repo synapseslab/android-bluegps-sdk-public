@@ -4,7 +4,7 @@
 
 | Latest Update    | Stable Release	 | Beta Release    | Alpha Release   |
 | ---------------- | --------------- | --------------- | --------------- |
-| November 18, 2026  | 6.4.1          | -               | -               |
+| December 1, 2026  | 6.4.2          | -               | -               |
 
 ## Integration guide
 ### Requirements
